@@ -1,0 +1,11 @@
+import 'package:get/get.dart';
+
+class NavigationController extends GetxController {
+  var currentIndex = 0.obs;
+
+  @override
+  void onInit() {
+    super.onInit();
+    currentIndex.value = 0; // Reset index every time the controller initializes
+  }
+}
