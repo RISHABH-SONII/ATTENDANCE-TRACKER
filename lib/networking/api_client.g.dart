@@ -14,7 +14,7 @@ class _ApiClient implements ApiClient {
     this.baseUrl,
     this.errorLogger,
   }) {
-    baseUrl ??= 'https://attendance.inurum.com/api/';
+    baseUrl ??= 'http://attendance.inurum.com/api/';
   }
 
   final Dio _dio;

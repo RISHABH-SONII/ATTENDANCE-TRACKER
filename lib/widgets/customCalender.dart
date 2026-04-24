@@ -15,7 +15,7 @@ class CustomCalender extends StatelessWidget {
       () => TableCalendar(
         headerVisible: false,
         firstDay: DateTime.utc(2020, 01, 01),
-        lastDay: DateTime.utc(2025, 12, 31),
+        lastDay: DateTime.utc(2050, 12, 31),
         focusedDay: focusedDay.value,
         selectedDayPredicate: (day) {
           print("selectedday---${selectedDay}");
@@ -73,7 +73,7 @@ class CustomCalender extends StatelessWidget {
 //       () => TableCalendar(
 //         headerVisible: false,
 //         firstDay: DateTime.utc(2020, 01, 01),
-//         lastDay: DateTime.utc(2025, 12, 31),
+//         lastDay: DateTime.utc(2050, 12, 31),
 //         focusedDay: focusedDay.value,
 //         selectedDayPredicate: (day) {
 //           print("selectedday---${selectedDay.value}");
@@ -141,7 +141,7 @@ class CustomCalender extends StatelessWidget {
           () => TableCalendar(
         headerVisible: false,
         firstDay: DateTime.utc(2020, 01, 01),
-        lastDay: DateTime.utc(2025, 12, 31),
+        lastDay: DateTime.utc(2050, 12, 31),
         focusedDay: focusedDay.value,
         selectedDayPredicate: (day) {
           print("selectedday---${selectedDay.value}");

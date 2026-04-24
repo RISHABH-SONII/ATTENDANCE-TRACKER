@@ -1,0 +1,166 @@
+Analyzing attendance_app...                                     
+
+   info • The file name 'appColors.dart' isn't a lower_case_with_underscores identifier • lib/appTheme/appColors.dart:1:1 • file_names
+   info • The file name 'appTextTheme.dart' isn't a lower_case_with_underscores identifier • lib/appTheme/appTextTheme.dart:1:1 • file_names
+   info • The file name 'bottomNavigation.dart' isn't a lower_case_with_underscores identifier • lib/bottomNavigation.dart:1:1 • file_names
+   info • The variable name 'user_id_FK' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:18:8 • non_constant_identifier_names
+   info • The variable name 'check_in_time' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:20:8 • non_constant_identifier_names
+   info • The variable name 'check_out_time' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:21:8 • non_constant_identifier_names
+   info • The variable name 'device_id_FK' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:23:8 • non_constant_identifier_names
+   info • The variable name 'total_working_hours' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:24:8 • non_constant_identifier_names
+   info • The variable name 'total_office_hours' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:25:8 • non_constant_identifier_names
+   info • The variable name 'break_time' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:26:8 • non_constant_identifier_names
+   info • The variable name 'attendance_logs_ids' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:27:11 • non_constant_identifier_names
+   info • The variable name 'first_name' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:28:11 • non_constant_identifier_names
+   info • The variable name 'last_name' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:29:11 • non_constant_identifier_names
+   info • The variable name 'department_id_FK' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:32:8 • non_constant_identifier_names
+   info • The variable name 'department_name' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:33:11 • non_constant_identifier_names
+   info • The variable name 'designation_id_FK' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:34:8 • non_constant_identifier_names
+   info • The variable name 'user_profile_img' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:35:11 • non_constant_identifier_names
+   info • The variable name 'designation_name' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:36:11 • non_constant_identifier_names
+   info • The variable name 'user_id_FK' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:38:23 • non_constant_identifier_names
+   info • The variable name 'check_in_time' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:38:51 • non_constant_identifier_names
+   info • The variable name 'check_out_time' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:38:71 • non_constant_identifier_names
+   info • The variable name 'device_id_FK' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:38:105 • non_constant_identifier_names
+   info • The variable name 'total_working_hours' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:38:124 • non_constant_identifier_names
+   info • The variable name 'total_office_hours' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:38:150 • non_constant_identifier_names
+   info • The variable name 'break_time' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:38:175 • non_constant_identifier_names
+   info • The variable name 'attendance_logs_ids' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:38:192 • non_constant_identifier_names
+   info • The variable name 'first_name' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:38:218 • non_constant_identifier_names
+   info • The variable name 'last_name' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:38:235 • non_constant_identifier_names
+   info • The variable name 'department_id_FK' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:38:282 • non_constant_identifier_names
+   info • The variable name 'department_name' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:38:305 • non_constant_identifier_names
+   info • The variable name 'designation_id_FK' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:38:327 • non_constant_identifier_names
+   info • The variable name 'user_profile_img' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:38:351 • non_constant_identifier_names
+   info • The variable name 'designation_name' isn't a lowerCamelCase identifier • lib/data/get_check_in_response.dart:38:374 • non_constant_identifier_names
+   info • The variable name 'user_id' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:18:8 • non_constant_identifier_names
+   info • The variable name 'first_name' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:19:11 • non_constant_identifier_names
+   info • The variable name 'last_name' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:20:11 • non_constant_identifier_names
+   info • The variable name 'user_profile_img' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:22:11 • non_constant_identifier_names
+   info • The variable name 'department_id' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:23:8 • non_constant_identifier_names
+   info • The variable name 'department_name' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:24:11 • non_constant_identifier_names
+   info • The variable name 'designation_id' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:25:8 • non_constant_identifier_names
+warning • The '?' is unnecessary because 'dynamic' is nullable without it • lib/data/get_data_by_date_response.dart:26:10 • unnecessary_question_mark
+   info • The variable name 'user_id' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:29:18 • non_constant_identifier_names
+   info • The variable name 'first_name' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:29:32 • non_constant_identifier_names
+   info • The variable name 'last_name' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:29:49 • non_constant_identifier_names
+   info • The variable name 'user_profile_img' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:29:77 • non_constant_identifier_names
+   info • The variable name 'department_id' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:29:100 • non_constant_identifier_names
+   info • The variable name 'department_name' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:29:120 • non_constant_identifier_names
+   info • The variable name 'designation_id' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:29:142 • non_constant_identifier_names
+   info • The variable name 'user_id_FK' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:37:8 • non_constant_identifier_names
+   info • The variable name 'check_in_time' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:39:8 • non_constant_identifier_names
+   info • The variable name 'check_out_time' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:40:8 • non_constant_identifier_names
+   info • The variable name 'device_id_FK' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:42:8 • non_constant_identifier_names
+   info • The variable name 'total_working_hours' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:43:8 • non_constant_identifier_names
+   info • The variable name 'total_office_hours' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:44:8 • non_constant_identifier_names
+   info • The variable name 'break_time' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:45:8 • non_constant_identifier_names
+   info • The variable name 'attendance_logs_ids' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:46:11 • non_constant_identifier_names
+   info • The variable name 'user_id_FK' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:48:29 • non_constant_identifier_names
+   info • The variable name 'check_in_time' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:48:57 • non_constant_identifier_names
+   info • The variable name 'check_out_time' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:48:77 • non_constant_identifier_names
+   info • The variable name 'device_id_FK' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:48:111 • non_constant_identifier_names
+   info • The variable name 'total_working_hours' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:48:130 • non_constant_identifier_names
+   info • The variable name 'total_office_hours' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:48:156 • non_constant_identifier_names
+   info • The variable name 'break_time' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:48:181 • non_constant_identifier_names
+   info • The variable name 'attendance_logs_ids' isn't a lowerCamelCase identifier • lib/data/get_data_by_date_response.dart:48:198 • non_constant_identifier_names
+   info • The variable name 'leave_id_PK' isn't a lowerCamelCase identifier • lib/data/leave_list_response.dart:19:8 • non_constant_identifier_names
+   info • The variable name 'user_id_FK' isn't a lowerCamelCase identifier • lib/data/leave_list_response.dart:20:8 • non_constant_identifier_names
+warning • The '?' is unnecessary because 'dynamic' is nullable without it • lib/data/leave_list_response.dart:22:10 • unnecessary_question_mark
+warning • The '?' is unnecessary because 'dynamic' is nullable without it • lib/data/leave_list_response.dart:23:10 • unnecessary_question_mark
+warning • The '?' is unnecessary because 'dynamic' is nullable without it • lib/data/leave_list_response.dart:25:10 • unnecessary_question_mark
+warning • The '?' is unnecessary because 'dynamic' is nullable without it • lib/data/leave_list_response.dart:26:10 • unnecessary_question_mark
+warning • The '?' is unnecessary because 'dynamic' is nullable without it • lib/data/leave_list_response.dart:27:10 • unnecessary_question_mark
+   info • The variable name 'leave_type_id_FK' isn't a lowerCamelCase identifier • lib/data/leave_list_response.dart:29:8 • non_constant_identifier_names
+   info • The variable name 'leave_name' isn't a lowerCamelCase identifier • lib/data/leave_list_response.dart:30:11 • non_constant_identifier_names
+   info • The variable name 'first_name' isn't a lowerCamelCase identifier • lib/data/leave_list_response.dart:31:11 • non_constant_identifier_names
+   info • The variable name 'last_name' isn't a lowerCamelCase identifier • lib/data/leave_list_response.dart:32:11 • non_constant_identifier_names
+   info • The variable name 'leave_id_PK' isn't a lowerCamelCase identifier • lib/data/leave_list_response.dart:37:13 • non_constant_identifier_names
+   info • The variable name 'user_id_FK' isn't a lowerCamelCase identifier • lib/data/leave_list_response.dart:38:14 • non_constant_identifier_names
+   info • The variable name 'leave_type_id_FK' isn't a lowerCamelCase identifier • lib/data/leave_list_response.dart:47:14 • non_constant_identifier_names
+   info • The variable name 'leave_name' isn't a lowerCamelCase identifier • lib/data/leave_list_response.dart:48:14 • non_constant_identifier_names
+   info • The variable name 'first_name' isn't a lowerCamelCase identifier • lib/data/leave_list_response.dart:49:14 • non_constant_identifier_names
+   info • The variable name 'last_name' isn't a lowerCamelCase identifier • lib/data/leave_list_response.dart:50:14 • non_constant_identifier_names
+   info • The variable name 'leave_type_id_PK' isn't a lowerCamelCase identifier • lib/data/leave_type_response.dart:19:8 • non_constant_identifier_names
+warning • The '?' is unnecessary because 'dynamic' is nullable without it • lib/data/leave_type_response.dart:21:10 • unnecessary_question_mark
+   info • The variable name 'leave_type_id_PK' isn't a lowerCamelCase identifier • lib/data/leave_type_response.dart:23:23 • non_constant_identifier_names
+   info • Don't invoke 'print' in production code • lib/modules/dashboard_module/dashboard_controller.dart:76:9 • avoid_print
+warning • Unnecessary cast • lib/modules/dashboard_module/dashboard_controller.dart:81:19 • unnecessary_cast
+   info • Don't invoke 'print' in production code • lib/modules/dashboard_module/dashboard_controller.dart:82:9 • avoid_print
+warning • The value of the local variable 'currentDatee' isn't used • lib/modules/dashboard_module/dashboard_controller.dart:91:12 • unused_local_variable
+   info • Don't invoke 'print' in production code • lib/modules/dashboard_module/dashboard_controller.dart:101:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/modules/dashboard_module/dashboard_controller.dart:109:5 • avoid_print
+warning • The value of the local variable 'currentDatee' isn't used • lib/modules/dashboard_module/dashboard_controller.dart:122:12 • unused_local_variable
+   info • Don't invoke 'print' in production code • lib/modules/dashboard_module/dashboard_controller.dart:132:7 • avoid_print
+warning • Unused import: 'package:attandenceapp/routes/appPages.dart' • lib/modules/dashboard_module/dashboard_page.dart:4:8 • unused_import
+   info • Don't invoke 'print' in production code • lib/modules/dashboard_module/dashboard_page.dart:105:25 • avoid_print
+warning • Unused import: 'package:attandenceapp/utils/functions.dart' • lib/modules/forget_module/forget_controller.dart:4:8 • unused_import
+   info • 'WillPopScope' is deprecated and shouldn't be used. Use PopScope instead. The Android predictive back feature will not work with WillPopScope. This feature was deprecated after v3.12.0-1.0.pre • lib/modules/forget_module/forget_page.dart:15:14 • deprecated_member_use
+warning • The operand can't be 'null', so the condition is always 'false' • lib/modules/forget_module/forget_page.dart:66:56 • unnecessary_null_comparison
+warning • The operand can't be 'null', so the condition is always 'false' • lib/modules/forget_module/forget_page.dart:77:56 • unnecessary_null_comparison
+   info • Don't invoke 'print' in production code • lib/modules/holiday_module/holiday_controller.dart:15:5 • avoid_print
+warning • The member 'value' can only be used within instance members of subclasses of 'RxList' • lib/modules/holiday_module/holiday_page.dart:46:43 • invalid_use_of_protected_member
+   info • The import of 'package:get/get_core/src/get_main.dart' is unnecessary because all of the used elements are also provided by the import of 'package:get/get.dart' • lib/modules/leave_application_module/leave_application_controller.dart:5:8 • unnecessary_import
+   info • The import of 'package:get/get_rx/src/rx_types/rx_types.dart' is unnecessary because all of the used elements are also provided by the import of 'package:get/get.dart' • lib/modules/leave_application_module/leave_application_controller.dart:6:8 • unnecessary_import
+   info • The import of 'package:get/get_state_manager/src/simple/get_controllers.dart' is unnecessary because all of the used elements are also provided by the import of 'package:get/get.dart' • lib/modules/leave_application_module/leave_application_controller.dart:7:8 • unnecessary_import
+   info • Don't invoke 'print' in production code • lib/modules/leave_application_module/leave_application_controller.dart:80:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/modules/leave_application_module/leave_application_controller.dart:81:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/modules/leave_application_module/leave_application_controller.dart:92:7 • avoid_print
+   info • Unnecessary braces in a string interpolation • lib/modules/leave_application_module/leave_application_controller.dart:92:14 • unnecessary_brace_in_string_interps
+   info • Don't invoke 'print' in production code • lib/modules/leave_application_module/leave_application_controller.dart:96:9 • avoid_print
+   info • Unnecessary braces in a string interpolation • lib/modules/leave_application_module/leave_application_controller.dart:96:29 • unnecessary_brace_in_string_interps
+   info • Don't invoke 'print' in production code • lib/modules/leave_application_module/leave_application_controller.dart:98:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/modules/leave_application_module/leave_application_controller.dart:102:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/modules/leave_application_module/leave_application_page.dart:326:25 • avoid_print
+   info • An uninitialized field should have an explicit type annotation • lib/modules/leave_module/leave_controller.dart:11:7 • prefer_typing_uninitialized_variables
+   info • Don't invoke 'print' in production code • lib/modules/leave_module/leave_controller.dart:15:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/modules/leave_module/leave_controller.dart:26:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/modules/leave_module/leave_controller.dart:31:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/modules/leave_module/leave_controller.dart:35:7 • avoid_print
+   info • Unnecessary braces in a string interpolation • lib/modules/leave_module/leave_controller.dart:35:14 • unnecessary_brace_in_string_interps
+   info • Don't invoke 'print' in production code • lib/modules/leave_module/leave_controller.dart:40:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/modules/leave_module/leave_controller.dart:44:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/modules/login_module/login_controller.dart:178:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/modules/login_module/login_controller.dart:196:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/modules/profile_module/profile_controller.dart:45:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/modules/profile_module/profile_controller.dart:46:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/modules/profile_module/profile_controller.dart:47:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/modules/profile_module/profile_controller.dart:62:11 • avoid_print
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/profile_module/profile_page.dart:948:32 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/profile_module/profile_page.dart:984:49 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/profile_module/profile_page.dart:1009:34 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/profile_module/profile_page.dart:1037:49 • deprecated_member_use
+warning • A value for optional parameter 'baseUrl' isn't ever given • lib/networking/api_client.g.dart:14:10 • unused_element_parameter
+warning • A value for optional parameter 'errorLogger' isn't ever given • lib/networking/api_client.g.dart:15:10 • unused_element_parameter
+   info • Don't invoke 'print' in production code • lib/networking/dio_interceptor.dart:6:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/networking/dio_interceptor.dart:8:5 • avoid_print
+   info • The file name 'appPages.dart' isn't a lower_case_with_underscores identifier • lib/routes/appPages.dart:1:1 • file_names
+warning • Unused import: 'package:attandenceapp/modules/edit_profile_module/edit_profile.dart' • lib/routes/appPages.dart:4:8 • unused_import
+   info • The file name 'appPages.dart' isn't a lower_case_with_underscores identifier • lib/routes/appRoutes.dart:1:1 • file_names
+   info • The constant name 'LOGIN' isn't a lowerCamelCase identifier • lib/routes/appRoutes.dart:3:16 • constant_identifier_names
+   info • The constant name 'FORGET' isn't a lowerCamelCase identifier • lib/routes/appRoutes.dart:4:16 • constant_identifier_names
+   info • The constant name 'RESET' isn't a lowerCamelCase identifier • lib/routes/appRoutes.dart:5:16 • constant_identifier_names
+   info • The constant name 'DASHBOARDPAGE' isn't a lowerCamelCase identifier • lib/routes/appRoutes.dart:6:16 • constant_identifier_names
+   info • The constant name 'LEAVEPAGE' isn't a lowerCamelCase identifier • lib/routes/appRoutes.dart:7:16 • constant_identifier_names
+   info • The constant name 'LEAVEAPPLICATIONPAGE' isn't a lowerCamelCase identifier • lib/routes/appRoutes.dart:8:16 • constant_identifier_names
+   info • The constant name 'HOLIDAYPAGE' isn't a lowerCamelCase identifier • lib/routes/appRoutes.dart:9:16 • constant_identifier_names
+   info • The constant name 'BOTTOMNAVIGATION' isn't a lowerCamelCase identifier • lib/routes/appRoutes.dart:10:16 • constant_identifier_names
+   info • The constant name 'PROFILEPAGE' isn't a lowerCamelCase identifier • lib/routes/appRoutes.dart:11:16 • constant_identifier_names
+   info • The type of the right operand ('ConnectivityResult') isn't a subtype or a supertype of the left operand ('List<ConnectivityResult>') • lib/utils/functions.dart:6:31 • unrelated_type_equality_checks
+   info • The file name 'myService.dart' isn't a lower_case_with_underscores identifier • lib/utils/myService.dart:1:1 • file_names
+   info • Don't invoke 'print' in production code • lib/utils/myService.dart:44:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/utils/user_preferences.dart:67:5 • avoid_print
+   info • The file name 'activityChip.dart' isn't a lower_case_with_underscores identifier • lib/widgets/activityChip.dart:1:1 • file_names
+   info • The file name 'customCalender.dart' isn't a lower_case_with_underscores identifier • lib/widgets/customCalender.dart:1:1 • file_names
+   info • Constructors in '@immutable' classes should be declared as 'const' • lib/widgets/customCalender.dart:131:3 • prefer_const_constructors_in_immutables
+   info • Don't invoke 'print' in production code • lib/widgets/customCalender.dart:147:11 • avoid_print
+   info • Don't invoke 'print' in production code • lib/widgets/customCalender.dart:155:13 • avoid_print
+   info • Unnecessary braces in a string interpolation • lib/widgets/customCalender.dart:155:49 • unnecessary_brace_in_string_interps
+   info • Invalid use of a private type in a public API • lib/widgets/custom_switch.dart:12:3 • library_private_types_in_public_api
+   info • The file name 'gredientText.dart' isn't a lower_case_with_underscores identifier • lib/widgets/gredientText.dart:1:1 • file_names
+   info • The file name 'leaveCards.dart' isn't a lower_case_with_underscores identifier • lib/widgets/leaveCards.dart:1:1 • file_names
+   info • The file name 'leaveRecordCard.dart' isn't a lower_case_with_underscores identifier • lib/widgets/leaveRecordCard.dart:1:1 • file_names
+   info • The file name 'mySnackbar.dart' isn't a lower_case_with_underscores identifier • lib/widgets/mySnackbar.dart:1:1 • file_names
+   info • The file name 'squareCards.dart' isn't a lower_case_with_underscores identifier • lib/widgets/squareCards.dart:1:1 • file_names
+
+162 issues found. (ran in 2.3s)

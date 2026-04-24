@@ -767,7 +767,7 @@ class ProfilePage extends GetView<ProfileController> {
                               shape: RoundedRectangleBorder(
                                   borderRadius: BorderRadius.circular(10))),
                           onPressed: () {
-                            // Get.toNamed(Routes.EDITPROFILE,arguments: "");
+                             Get.toNamed(Routes.EDITPROFILE,arguments: "");
                           },
                           child: Row(
                             children: [

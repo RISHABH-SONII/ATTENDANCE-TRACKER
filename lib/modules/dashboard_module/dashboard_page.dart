@@ -289,6 +289,9 @@ class DashBoardScreen extends GetView<DashBoardController> {
                           ),
                   ),
                   20.kh,
+
+
+
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [

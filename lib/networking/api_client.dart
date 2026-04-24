@@ -17,7 +17,8 @@ import '../data/get_data_by_date_response.dart';
 
 part 'api_client.g.dart';
 
-@RestApi(baseUrl: 'https://attendance.inurum.com/api/')
+@RestApi(baseUrl: 'http://attendance.inurum.com/api/')
+
 abstract class ApiClient {
   factory ApiClient() {
     Dio dio = Dio(BaseOptions(

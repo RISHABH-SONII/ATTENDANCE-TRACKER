@@ -9,5 +9,5 @@ abstract class Routes{
   static const HOLIDAYPAGE = "/holidaypage";
   static const BOTTOMNAVIGATION = "/bottomnavigation";
   static const PROFILEPAGE = "/profilepage";
-  // static const EDITPROFILE = "/editprofilepage";
+  static const EDITPROFILE = "/editprofilepage";
 }

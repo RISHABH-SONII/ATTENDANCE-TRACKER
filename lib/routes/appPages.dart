@@ -66,10 +66,10 @@ abstract class AppPages {
       page: () => ProfilePage(),
       binding: ProfileBindings(),
     ),
-    // GetPage(
-    //   name: Routes.EDITPROFILE,
-    //   page: () => EditProfile(),
-    //   binding: ProfileBindings(),
-    // ),
+    GetPage(
+      name: Routes.EDITPROFILE,
+      page: () => EditProfile(),
+      binding: ProfileBindings(),
+    ),
   ];
 }
